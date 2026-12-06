@@ -131,3 +131,40 @@ a{
    color: #8d8d8d;
    font-weight: 300;
 }
+.image{
+    width: 40%;
+}
+.img{
+    width: 400px;
+    
+    height: auto;
+}
+.job-info{
+    width: 400px;
+    right: 200px;
+    }
+.image{
+    float:right;
+}
+.card-info{
+    display: inline-block;
+}
+.card{
+    width: 200px;
+    height: 100px;
+    display: inline-block;
+    text-align: center;
+    background-color: beige;
+    margin: 20px;
+}
+.cardl{
+    text-align: center;
+    width: 10px;
+}
+#card{
+    background-color: blanchedalmond;
+    display: inline-block;
+    width: auto;
+    height: auto;
+    margin: 2px;
+}
